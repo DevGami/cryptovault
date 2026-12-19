@@ -373,16 +373,17 @@ def _pf_big_move(square: np.ndarray, rng: random.Random) -> np.ndarray:
 def playfair_break(
     ciphertext: str,
     restarts: int = 8,
-    iterations: int = 400000,
+    iterations: int = 300000,
     scorer: QuadgramScorer | None = None,
     rng: random.Random | None = None,
     progress: Progress = None,
     time_limit: float | None = None,
     t_start: float | None = None,
+    t_end: float | None = None,
 ) -> AttackResult:
     """Simulated annealing: start from a random square, keep changes that read more like
-    English, and early on sometimes accept worse ones to escape local maxima. Restarts stop
-    once a decryption scores like English text."""
+    English, and sometimes accept worse ones to escape local maxima. Restarts stop once a
+    decryption scores like English text."""
     started = time.perf_counter()
     scorer = scorer or default_scorer()
     rng = rng or random.Random()
@@ -393,8 +394,11 @@ def playfair_break(
         raise ValueError("ciphertext too short to attack")
     score = _PlayfairScorer(text, scorer)
     quads = len(text) - 3
-    # Start temperature in log10 score units, tuned on held-out text (see README); cools to 0.
-    t0 = t_start if t_start is not None else max(8.0, 0.1 * len(text))
+    # Temperature in log10 score units. A constant 0.03 x text length worked best when tuned on
+    # the lab samples (11 of 15 single runs solved at 400 letters, against about 1 in 3 for cooling
+    # linearly from a high start); see the README.
+    t0 = t_start if t_start is not None else 0.03 * len(text)
+    t1 = t_end if t_end is not None else t0
     rand = rng.random
 
     best_square = np.arange(25, dtype=np.int64)
@@ -408,7 +412,7 @@ def playfair_break(
         local_best, local_square = current, square.copy()
         last_gain = 0
         for step in range(iterations):
-            temp = t0 * (1 - step / iterations) + 1e-3
+            temp = t0 + (t1 - t0) * step / iterations + 1e-3
             if rand() < 0.9:
                 i, j = int(rand() * 25), int(rand() * 25)
                 if i == j:

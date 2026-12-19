@@ -74,32 +74,32 @@ Every attack runs on held-out text: fictional news articles from another project
 the WordNet text the English statistics were built from. Keys are random. A trial counts as
 solved when at least 90% of the letters come back right. In short: Vigenère and Hill fall within
 two seconds once there are 100 to 200 letters, columnar transposition within seconds, and
-Playfair needs about 300 letters and up to two minutes of pure Python.
+Playfair within seconds from about 300 letters.
 
 ![Breaking a Playfair cipher in the lab](docs/lab-break.jpg)
 
 | cipher | attack | letters | solved | median seconds | max seconds |
 |---|---|---|---|---|---|
-| Vigenère, key 3-12 letters | IoC + chi-squared, refined by quadgrams | 50 | 11 / 20 | 0.08 | 0.12 |
-| Vigenère, key 3-12 letters | IoC + chi-squared, refined by quadgrams | 100 | 19 / 20 | 0.19 | 0.33 |
-| Vigenère, key 3-12 letters | IoC + chi-squared, refined by quadgrams | 200 | 20 / 20 | 0.24 | 0.44 |
-| Vigenère, key 3-12 letters | IoC + chi-squared, refined by quadgrams | 300 | 20 / 20 | 0.32 | 0.64 |
-| Hill 2x2 | row-by-row likelihood search | 30 | 11 / 20 | 0.01 | 0.02 |
-| Hill 2x2 | row-by-row likelihood search | 60 | 19 / 20 | 0.02 | 0.03 |
-| Hill 2x2 | row-by-row likelihood search | 100 | 20 / 20 | 0.03 | 0.04 |
-| Hill 2x2 | row-by-row likelihood search | 200 | 20 / 20 | 0.05 | 0.07 |
-| Hill 3x3 | row-by-row likelihood search | 60 | 11 / 20 | 0.46 | 1.07 |
-| Hill 3x3 | row-by-row likelihood search | 100 | 13 / 20 | 0.7 | 1.57 |
-| Hill 3x3 | row-by-row likelihood search | 200 | 20 / 20 | 1.08 | 1.23 |
-| Hill 3x3 | row-by-row likelihood search | 300 | 20 / 20 | 1.62 | 2.16 |
-| Columnar, 4-10 columns | permutation search + quadgrams | 60 | 17 / 20 | 1.55 | 2.01 |
-| Columnar, 4-10 columns | permutation search + quadgrams | 100 | 17 / 20 | 2.41 | 2.9 |
-| Columnar, 4-10 columns | permutation search + quadgrams | 200 | 18 / 20 | 4.12 | 4.5 |
-| Columnar, 4-10 columns | permutation search + quadgrams | 300 | 19 / 20 | 6.08 | 7.01 |
-| Playfair, random square | simulated annealing + quadgrams | 100 | 0 / 10 | 6.43 | 34.5 |
-| Playfair, random square | simulated annealing + quadgrams | 200 | 5 / 10 | 58.31 | 87.75 |
-| Playfair, random square | simulated annealing + quadgrams | 300 | 10 / 10 | 9.59 | 55.89 |
-| Playfair, random square | simulated annealing + quadgrams | 400 | 9 / 10 | 29.92 | 106.5 |
+| Vigenère, key 3-12 letters | IoC + chi-squared, refined by quadgrams | 50 | 11 / 20 | 0.04 | 0.07 |
+| Vigenère, key 3-12 letters | IoC + chi-squared, refined by quadgrams | 100 | 19 / 20 | 0.12 | 0.23 |
+| Vigenère, key 3-12 letters | IoC + chi-squared, refined by quadgrams | 200 | 20 / 20 | 0.19 | 0.3 |
+| Vigenère, key 3-12 letters | IoC + chi-squared, refined by quadgrams | 300 | 20 / 20 | 0.24 | 0.44 |
+| Hill 2x2 | row-by-row likelihood search | 30 | 11 / 20 | 0.01 | 0.01 |
+| Hill 2x2 | row-by-row likelihood search | 60 | 19 / 20 | 0.01 | 0.01 |
+| Hill 2x2 | row-by-row likelihood search | 100 | 20 / 20 | 0.02 | 0.02 |
+| Hill 2x2 | row-by-row likelihood search | 200 | 20 / 20 | 0.04 | 0.05 |
+| Hill 3x3 | row-by-row likelihood search | 60 | 11 / 20 | 0.34 | 0.85 |
+| Hill 3x3 | row-by-row likelihood search | 100 | 13 / 20 | 0.47 | 1.02 |
+| Hill 3x3 | row-by-row likelihood search | 200 | 20 / 20 | 0.84 | 0.93 |
+| Hill 3x3 | row-by-row likelihood search | 300 | 20 / 20 | 1.24 | 1.31 |
+| Columnar, 4-10 columns | permutation search + quadgrams | 60 | 17 / 20 | 1.05 | 1.11 |
+| Columnar, 4-10 columns | permutation search + quadgrams | 100 | 17 / 20 | 1.58 | 1.76 |
+| Columnar, 4-10 columns | permutation search + quadgrams | 200 | 18 / 20 | 2.86 | 2.97 |
+| Columnar, 4-10 columns | permutation search + quadgrams | 300 | 19 / 20 | 4.16 | 4.5 |
+| Playfair, random square | simulated annealing + quadgrams | 100 | 0 / 10 | 5.24 | 23.95 |
+| Playfair, random square | simulated annealing + quadgrams | 200 | 8 / 10 | 24.51 | 46.7 |
+| Playfair, random square | simulated annealing + quadgrams | 300 | 10 / 10 | 2.18 | 17.48 |
+| Playfair, random square | simulated annealing + quadgrams | 400 | 10 / 10 | 3.82 | 16.0 |
 
 The Hill cipher is linear, so known plaintext breaks it by solving equations:
 
@@ -113,6 +113,11 @@ The Hill cipher is linear, so known plaintext breaks it by solving equations:
 | 3x3 | 12 | 30 / 50 | 0.06 |
 | 3x3 | 18 | 45 / 50 | 0.09 |
 | 3x3 | 27 | 49 / 50 | 0.13 |
+
+The Playfair search first cooled from a high temperature. That version solved 5 of 10 texts at
+200 letters (median 58 s) and took a median of 10 s at 300. Tuning on the lab's own sample texts (not the held-out
+texts above) showed that a constant temperature, as Cowan (2008) uses, works far better, which
+gave the numbers above.
 
 Run `python -m evaluation.attack_eval`; raw results are in `evaluation/results/attacks.json`.
 
@@ -175,7 +180,7 @@ pip install -r requirements-dev.txt
 pytest -m "not slow"                  # 114 tests, about a minute
 pytest                                # adds the Playfair attack test
 python -m evaluation.legacy_audit     # the original code, measured
-python -m evaluation.attack_eval      # attack success rates (about 10 minutes)
+python -m evaluation.attack_eval      # attack success rates (a few minutes)
 python -m evaluation.benchmark        # speed, memory, guess cost
 ```
 

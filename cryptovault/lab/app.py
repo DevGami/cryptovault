@@ -185,7 +185,7 @@ with tab_hand:
 
 ATTACK_NOTES = {
     "Playfair": "Simulated annealing over key squares, scored by English quadgram statistics. "
-    "Needs about 300 letters; can take a minute or two.",
+    "Needs 300 letters or more to be reliable; usually takes seconds.",
     "Hill": "Each row of the decryption matrix is searched on its own (26² or 26³ options) and "
     "ranked by how English its letters look. With known plaintext it is pure algebra.",
     "Columnar transposition": "Tries every column order up to 7 columns, hill-climbs beyond. "
@@ -205,12 +205,14 @@ with tab_break:
             base = clean(own)
         else:
             base = clean(SAMPLES[source])
+        default_len = 400 if cipher == "Playfair" else 300
         length = st.slider(
             "Letters to encrypt",
             60,
-            max(60, min(len(base), 400)),
-            min(300, max(60, len(base))),
+            max(60, min(len(base), 500)),
+            min(default_len, max(60, len(base))),
             step=10,
+            key=f"brk_len_{cipher}",
         )
         plain = base[:length]
         if "brk_seed" not in st.session_state:
