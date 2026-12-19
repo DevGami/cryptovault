@@ -1,0 +1,2380 @@
+{
+  "table": [
+    {
+      "cipher": "Vigenère, key 3-12 letters",
+      "attack": "IoC + chi-squared, refined by quadgrams",
+      "letters": 50,
+      "solved": "11 / 20",
+      "median seconds": 0.08,
+      "max seconds": 0.12
+    },
+    {
+      "cipher": "Vigenère, key 3-12 letters",
+      "attack": "IoC + chi-squared, refined by quadgrams",
+      "letters": 100,
+      "solved": "19 / 20",
+      "median seconds": 0.19,
+      "max seconds": 0.33
+    },
+    {
+      "cipher": "Vigenère, key 3-12 letters",
+      "attack": "IoC + chi-squared, refined by quadgrams",
+      "letters": 200,
+      "solved": "20 / 20",
+      "median seconds": 0.24,
+      "max seconds": 0.44
+    },
+    {
+      "cipher": "Vigenère, key 3-12 letters",
+      "attack": "IoC + chi-squared, refined by quadgrams",
+      "letters": 300,
+      "solved": "20 / 20",
+      "median seconds": 0.32,
+      "max seconds": 0.64
+    },
+    {
+      "cipher": "Hill 2x2",
+      "attack": "row-by-row likelihood search",
+      "letters": 30,
+      "solved": "11 / 20",
+      "median seconds": 0.01,
+      "max seconds": 0.02
+    },
+    {
+      "cipher": "Hill 2x2",
+      "attack": "row-by-row likelihood search",
+      "letters": 60,
+      "solved": "19 / 20",
+      "median seconds": 0.02,
+      "max seconds": 0.03
+    },
+    {
+      "cipher": "Hill 2x2",
+      "attack": "row-by-row likelihood search",
+      "letters": 100,
+      "solved": "20 / 20",
+      "median seconds": 0.03,
+      "max seconds": 0.04
+    },
+    {
+      "cipher": "Hill 2x2",
+      "attack": "row-by-row likelihood search",
+      "letters": 200,
+      "solved": "20 / 20",
+      "median seconds": 0.05,
+      "max seconds": 0.07
+    },
+    {
+      "cipher": "Hill 3x3",
+      "attack": "row-by-row likelihood search",
+      "letters": 60,
+      "solved": "11 / 20",
+      "median seconds": 0.46,
+      "max seconds": 1.07
+    },
+    {
+      "cipher": "Hill 3x3",
+      "attack": "row-by-row likelihood search",
+      "letters": 100,
+      "solved": "13 / 20",
+      "median seconds": 0.7,
+      "max seconds": 1.57
+    },
+    {
+      "cipher": "Hill 3x3",
+      "attack": "row-by-row likelihood search",
+      "letters": 200,
+      "solved": "20 / 20",
+      "median seconds": 1.08,
+      "max seconds": 1.23
+    },
+    {
+      "cipher": "Hill 3x3",
+      "attack": "row-by-row likelihood search",
+      "letters": 300,
+      "solved": "20 / 20",
+      "median seconds": 1.62,
+      "max seconds": 2.16
+    },
+    {
+      "cipher": "Columnar, 4-10 columns",
+      "attack": "permutation search + quadgrams",
+      "letters": 60,
+      "solved": "17 / 20",
+      "median seconds": 1.55,
+      "max seconds": 2.01
+    },
+    {
+      "cipher": "Columnar, 4-10 columns",
+      "attack": "permutation search + quadgrams",
+      "letters": 100,
+      "solved": "17 / 20",
+      "median seconds": 2.41,
+      "max seconds": 2.9
+    },
+    {
+      "cipher": "Columnar, 4-10 columns",
+      "attack": "permutation search + quadgrams",
+      "letters": 200,
+      "solved": "18 / 20",
+      "median seconds": 4.12,
+      "max seconds": 4.5
+    },
+    {
+      "cipher": "Columnar, 4-10 columns",
+      "attack": "permutation search + quadgrams",
+      "letters": 300,
+      "solved": "19 / 20",
+      "median seconds": 6.08,
+      "max seconds": 7.01
+    },
+    {
+      "cipher": "Playfair, random square",
+      "attack": "simulated annealing + quadgrams",
+      "letters": 100,
+      "solved": "0 / 10",
+      "median seconds": 6.43,
+      "max seconds": 34.5
+    },
+    {
+      "cipher": "Playfair, random square",
+      "attack": "simulated annealing + quadgrams",
+      "letters": 200,
+      "solved": "5 / 10",
+      "median seconds": 58.31,
+      "max seconds": 87.75
+    },
+    {
+      "cipher": "Playfair, random square",
+      "attack": "simulated annealing + quadgrams",
+      "letters": 300,
+      "solved": "10 / 10",
+      "median seconds": 9.59,
+      "max seconds": 55.89
+    },
+    {
+      "cipher": "Playfair, random square",
+      "attack": "simulated annealing + quadgrams",
+      "letters": 400,
+      "solved": "9 / 10",
+      "median seconds": 29.92,
+      "max seconds": 106.5
+    }
+  ],
+  "known_plaintext": [
+    {
+      "key": "2x2",
+      "known letters": 4,
+      "key recovered": "11 / 50",
+      "median ms": 0.02
+    },
+    {
+      "key": "2x2",
+      "known letters": 6,
+      "key recovered": "25 / 50",
+      "median ms": 0.03
+    },
+    {
+      "key": "2x2",
+      "known letters": 8,
+      "key recovered": "38 / 50",
+      "median ms": 0.04
+    },
+    {
+      "key": "2x2",
+      "known letters": 12,
+      "key recovered": "46 / 50",
+      "median ms": 0.04
+    },
+    {
+      "key": "3x3",
+      "known letters": 9,
+      "key recovered": "18 / 50",
+      "median ms": 0.02
+    },
+    {
+      "key": "3x3",
+      "known letters": 12,
+      "key recovered": "30 / 50",
+      "median ms": 0.06
+    },
+    {
+      "key": "3x3",
+      "known letters": 18,
+      "key recovered": "45 / 50",
+      "median ms": 0.09
+    },
+    {
+      "key": "3x3",
+      "known letters": 27,
+      "key recovered": "49 / 50",
+      "median ms": 0.13
+    }
+  ],
+  "trials": [
+    {
+      "cipher": "playfair",
+      "length": 400,
+      "accuracy": 1.0,
+      "seconds": 10.833
+    },
+    {
+      "cipher": "playfair",
+      "length": 400,
+      "accuracy": 1.0,
+      "seconds": 9.948
+    },
+    {
+      "cipher": "playfair",
+      "length": 400,
+      "accuracy": 1.0,
+      "seconds": 91.228
+    },
+    {
+      "cipher": "playfair",
+      "length": 400,
+      "accuracy": 1.0,
+      "seconds": 48.997
+    },
+    {
+      "cipher": "playfair",
+      "length": 400,
+      "accuracy": 0.1408,
+      "seconds": 106.496
+    },
+    {
+      "cipher": "playfair",
+      "length": 400,
+      "accuracy": 1.0,
+      "seconds": 10.189
+    },
+    {
+      "cipher": "playfair",
+      "length": 400,
+      "accuracy": 1.0,
+      "seconds": 10.845
+    },
+    {
+      "cipher": "playfair",
+      "length": 400,
+      "accuracy": 1.0,
+      "seconds": 100.936
+    },
+    {
+      "cipher": "playfair",
+      "length": 400,
+      "accuracy": 1.0,
+      "seconds": 10.768
+    },
+    {
+      "cipher": "playfair",
+      "length": 400,
+      "accuracy": 1.0,
+      "seconds": 50.76
+    },
+    {
+      "cipher": "playfair",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 7.218
+    },
+    {
+      "cipher": "playfair",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 10.659
+    },
+    {
+      "cipher": "playfair",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 8.182
+    },
+    {
+      "cipher": "playfair",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 8.214
+    },
+    {
+      "cipher": "playfair",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 8.514
+    },
+    {
+      "cipher": "playfair",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 31.919
+    },
+    {
+      "cipher": "playfair",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 33.286
+    },
+    {
+      "cipher": "playfair",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 20.895
+    },
+    {
+      "cipher": "playfair",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 7.314
+    },
+    {
+      "cipher": "playfair",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 55.887
+    },
+    {
+      "cipher": "playfair",
+      "length": 200,
+      "accuracy": 0.9167,
+      "seconds": 7.334
+    },
+    {
+      "cipher": "playfair",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 19.552
+    },
+    {
+      "cipher": "playfair",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 30.561
+    },
+    {
+      "cipher": "playfair",
+      "length": 200,
+      "accuracy": 0.0743,
+      "seconds": 87.336
+    },
+    {
+      "cipher": "playfair",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 7.459
+    },
+    {
+      "cipher": "playfair",
+      "length": 200,
+      "accuracy": 0.1202,
+      "seconds": 87.751
+    },
+    {
+      "cipher": "playfair",
+      "length": 200,
+      "accuracy": 0.2913,
+      "seconds": 86.604
+    },
+    {
+      "cipher": "playfair",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 8.41
+    },
+    {
+      "cipher": "playfair",
+      "length": 200,
+      "accuracy": 0.0686,
+      "seconds": 86.058
+    },
+    {
+      "cipher": "playfair",
+      "length": 200,
+      "accuracy": 0.1262,
+      "seconds": 86.351
+    },
+    {
+      "cipher": "playfair",
+      "length": 100,
+      "accuracy": 0.1442,
+      "seconds": 7.075
+    },
+    {
+      "cipher": "playfair",
+      "length": 100,
+      "accuracy": 0.0784,
+      "seconds": 14.975
+    },
+    {
+      "cipher": "playfair",
+      "length": 100,
+      "accuracy": 0.0385,
+      "seconds": 5.754
+    },
+    {
+      "cipher": "playfair",
+      "length": 100,
+      "accuracy": 0.2404,
+      "seconds": 34.499
+    },
+    {
+      "cipher": "playfair",
+      "length": 100,
+      "accuracy": 0.1667,
+      "seconds": 5.789
+    },
+    {
+      "cipher": "playfair",
+      "length": 100,
+      "accuracy": 0.28,
+      "seconds": 4.091
+    },
+    {
+      "cipher": "playfair",
+      "length": 100,
+      "accuracy": 0.1275,
+      "seconds": 5.128
+    },
+    {
+      "cipher": "playfair",
+      "length": 100,
+      "accuracy": 0.1176,
+      "seconds": 4.977
+    },
+    {
+      "cipher": "playfair",
+      "length": 100,
+      "accuracy": 0.1058,
+      "seconds": 7.216
+    },
+    {
+      "cipher": "playfair",
+      "length": 100,
+      "accuracy": 0.0865,
+      "seconds": 25.565
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.432
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.387
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.252
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.21
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.41
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.376
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.166
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.251
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.131
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.326
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.262
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.188
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.643
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.249
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.577
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.305
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.418
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.468
+    },
+    {
+      "cipher": "vigenere",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 0.576
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.94
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 2.163
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.801
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.69
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.564
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.644
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.561
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.674
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.483
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.662
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.625
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.571
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.59
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.554
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.534
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.538
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.565
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.61
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.76
+    },
+    {
+      "cipher": "hill3",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 1.723
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 6.606
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 7.013
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 0.0267,
+      "seconds": 6.045
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 5.931
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 5.784
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 6.074
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 6.086
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 5.945
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 6.617
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 5.799
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 6.19
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 6.563
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 6.135
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 6.527
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 6.323
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 5.933
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 6.062
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 6.203
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 6.037
+    },
+    {
+      "cipher": "columnar",
+      "length": 300,
+      "accuracy": 1.0,
+      "seconds": 6.033
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.318
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.25
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.137
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.128
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.144
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.231
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.282
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.413
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.216
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.145
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.136
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.324
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.291
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.171
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.443
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.205
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.239
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.351
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.253
+    },
+    {
+      "cipher": "vigenere",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.257
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.049
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.039
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.056
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.049
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.039
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.046
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.056
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.066
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.039
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.051
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.047
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.053
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.057
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.04
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.044
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.05
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.062
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.041
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.055
+    },
+    {
+      "cipher": "hill2",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.056
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.13
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.163
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.021
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.039
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.052
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.074
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.995
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.123
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.03
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 0.979
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.066
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.138
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.147
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.054
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.077
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.017
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.19
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.181
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.192
+    },
+    {
+      "cipher": "hill3",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 1.233
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 4.123
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 0.03,
+      "seconds": 4.267
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 0.06,
+      "seconds": 4.384
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 4.447
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 4.496
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 4.083
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 4.226
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 4.115
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 3.968
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 3.956
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 3.919
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 4.124
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 3.719
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 3.938
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 3.969
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 4.1
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 4.058
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 4.411
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 4.477
+    },
+    {
+      "cipher": "columnar",
+      "length": 200,
+      "accuracy": 1.0,
+      "seconds": 4.356
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.113
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.12
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.153
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.135
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.228
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.134
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.084
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.277
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.183
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.203
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.191
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.184
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.163
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.249
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.271
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.333
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.215
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.15
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.275
+    },
+    {
+      "cipher": "vigenere",
+      "length": 100,
+      "accuracy": 0.83,
+      "seconds": 0.268
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.037
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.037
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.032
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.032
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.031
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.034
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.036
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.036
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.037
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.038
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.032
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.031
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.03
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.037
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.036
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.031
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.037
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.033
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.028
+    },
+    {
+      "cipher": "hill2",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.027
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 0.4412,
+      "seconds": 0.653
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 0.7059,
+      "seconds": 0.661
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.693
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 0.7059,
+      "seconds": 0.694
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.656
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.73
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 1.569
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 0.1863,
+      "seconds": 0.698
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 0.6863,
+      "seconds": 0.679
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 0.7059,
+      "seconds": 0.631
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.703
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.636
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.644
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.672
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.879
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.814
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.819
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 0.6961,
+      "seconds": 0.876
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.892
+    },
+    {
+      "cipher": "hill3",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 0.814
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.808
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 0.04,
+      "seconds": 2.729
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.757
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.655
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.799
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.56
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.903
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.495
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 0.04,
+      "seconds": 2.551
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.591
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.205
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.086
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.247
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.255
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 0.03,
+      "seconds": 2.27
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.329
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.213
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.125
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.255
+    },
+    {
+      "cipher": "columnar",
+      "length": 100,
+      "accuracy": 1.0,
+      "seconds": 2.085
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.02
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.02
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.016
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.021
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.023
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.012
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.02
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.013
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.018
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.013
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.013
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.02
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.016
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.029
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.026
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.013
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 0.8,
+      "seconds": 0.013
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.013
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.019
+    },
+    {
+      "cipher": "hill2",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.021
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.396
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 0.1667,
+      "seconds": 0.465
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.488
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.46
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 0.0833,
+      "seconds": 0.373
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.453
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 0.7167,
+      "seconds": 0.407
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 0.0,
+      "seconds": 1.066
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 0.6833,
+      "seconds": 0.486
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 0.7167,
+      "seconds": 0.395
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.41
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.403
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.423
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.481
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 0.4667,
+      "seconds": 0.406
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 0.3667,
+      "seconds": 0.515
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.449
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.501
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 0.0667,
+      "seconds": 0.514
+    },
+    {
+      "cipher": "hill3",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 0.505
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 0.0167,
+      "seconds": 1.474
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 1.416
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 1.429
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 1.511
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 1.453
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 1.679
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 1.59
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 0.3167,
+      "seconds": 1.674
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 1.662
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 1.64
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 1.413
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 1.411
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 0.15,
+      "seconds": 1.425
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 1.421
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 1.471
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 1.681
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 1.752
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 1.843
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 2.006
+    },
+    {
+      "cipher": "columnar",
+      "length": 60,
+      "accuracy": 1.0,
+      "seconds": 1.981
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 1.0,
+      "seconds": 0.069
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 0.68,
+      "seconds": 0.081
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 1.0,
+      "seconds": 0.11
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 1.0,
+      "seconds": 0.093
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 1.0,
+      "seconds": 0.074
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 0.4,
+      "seconds": 0.122
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 1.0,
+      "seconds": 0.092
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 0.72,
+      "seconds": 0.077
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 0.32,
+      "seconds": 0.08
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 1.0,
+      "seconds": 0.092
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 0.52,
+      "seconds": 0.081
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 0.26,
+      "seconds": 0.086
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 0.18,
+      "seconds": 0.08
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 1.0,
+      "seconds": 0.085
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 1.0,
+      "seconds": 0.051
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 0.66,
+      "seconds": 0.078
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 0.6,
+      "seconds": 0.077
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 1.0,
+      "seconds": 0.066
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 1.0,
+      "seconds": 0.095
+    },
+    {
+      "cipher": "vigenere",
+      "length": 50,
+      "accuracy": 1.0,
+      "seconds": 0.056
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 1.0,
+      "seconds": 0.014
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 0.5333,
+      "seconds": 0.017
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 1.0,
+      "seconds": 0.012
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 0.5333,
+      "seconds": 0.01
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 1.0,
+      "seconds": 0.014
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 0.6667,
+      "seconds": 0.013
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 1.0,
+      "seconds": 0.011
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 0.0333,
+      "seconds": 0.011
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 0.0333,
+      "seconds": 0.014
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 0.0,
+      "seconds": 0.011
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 1.0,
+      "seconds": 0.013
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 1.0,
+      "seconds": 0.011
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 1.0,
+      "seconds": 0.01
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 1.0,
+      "seconds": 0.014
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 1.0,
+      "seconds": 0.009
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 1.0,
+      "seconds": 0.01
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 0.0333,
+      "seconds": 0.013
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 0.5333,
+      "seconds": 0.012
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 1.0,
+      "seconds": 0.012
+    },
+    {
+      "cipher": "hill2",
+      "length": 30,
+      "accuracy": 0.0,
+      "seconds": 0.012
+    }
+  ],
+  "solved_threshold": 0.9,
+  "workers": 5,
+  "wall_seconds": 331.7,
+  "quick": false
+}
