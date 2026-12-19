@@ -434,7 +434,10 @@ def playfair_break(
             done += 1
             if progress and done % 10000 == 0:
                 shown = local_square if local_best > best_score else best_square
-                progress(done / total_steps, to_text(score.letters(shown).tolist()))
+                fraction = done / total_steps
+                if time_limit:
+                    fraction = max(fraction, (time.perf_counter() - started) / time_limit)
+                progress(min(fraction, 1.0), to_text(score.letters(shown).tolist()))
             if time_limit and done % 2000 == 0 and time.perf_counter() - started > time_limit:
                 break
         if local_best > best_score:

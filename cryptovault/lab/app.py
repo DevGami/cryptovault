@@ -278,8 +278,10 @@ with tab_break:
                     live.markdown(diff_html(truth, best), unsafe_allow_html=True)
 
             if cipher == "Playfair":
+                # A fresh random search on every click, restarting until the time limit, so
+                # "Break it" again really tries something new on a hard key.
                 result = attacks.playfair_break(
-                    ct, progress=progress, time_limit=120, rng=random.Random(1)
+                    ct, progress=progress, time_limit=120, restarts=100, rng=random.Random()
                 )
             elif cipher == "Hill":
                 result = attacks.hill_ciphertext_only(ct, hill_n, progress=progress)
