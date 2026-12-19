@@ -127,7 +127,7 @@ with tab_hand:
                 )
                 ct = playfair.encrypt(text, kw)
                 steps = playfair.explain(text, kw)[:10]
-                st.dataframe(steps, hide_index=True, use_container_width=True)
+                st.dataframe(steps, hide_index=True, width="stretch")
                 back = playfair.decrypt(ct, kw)
             elif cipher == "Hill":
                 n = st.radio("Block size", [2, 3], horizontal=True)
@@ -244,11 +244,11 @@ with tab_break:
     with right:
         st.markdown("**Intercepted ciphertext**")
         mono(letters_to_text(ct))
-        go = st.button("🔓 Break it", type="primary", use_container_width=True)
+        go = st.button("🔓 Break it", type="primary", width="stretch")
         if cipher == "Hill":
             kpa = st.button(
                 f"Use known plaintext instead (first {hill_n * hill_n * 2} letters)",
-                use_container_width=True,
+                width="stretch",
             )
         else:
             kpa = False
@@ -306,7 +306,7 @@ with tab_break:
     if results:
         st.divider()
         st.markdown("**Measured on held-out text** (`python -m evaluation.attack_eval`)")
-        st.dataframe(results["table"], hide_index=True, use_container_width=True)
+        st.dataframe(results["table"], hide_index=True, width="stretch")
 
 # -------------------------------------------------------------------------------- block ciphers
 
@@ -339,7 +339,7 @@ with tab_block:
         .mark_rule(strokeDash=[4, 4], color="#9ca3af")
         .encode(y="y:Q")
     )
-    st.altair_chart((ideal + line).properties(height=260), use_container_width=True)
+    st.altair_chart((ideal + line).properties(height=260), width="stretch")
 
     st.markdown("#### Why the block mode matters (ECB leaks repeats)")
     msg = st.text_input("Message", "ATTACK AT DAWN! ATTACK AT DAWN! ATTACK AT DAWN! HOLD")
@@ -362,7 +362,7 @@ with tab_block:
     st.markdown("#### What happened to the original six layers")
     audit = load_result("legacy_audit.json")
     if audit:
-        st.dataframe(audit["summary"], hide_index=True, use_container_width=True)
+        st.dataframe(audit["summary"], hide_index=True, width="stretch")
     st.markdown(
         "- **Layers 1-4 (Playfair, Hill, columnar, Feistel) ran *inside* AES**, so an attacker "
         "never sees their output. They could add no security, only bugs: together they "

@@ -71,10 +71,17 @@ def test_lab_escapes_user_text():
 
 @pytest.fixture
 def gui_app(monkeypatch):
-    try:
-        root = tk.Tk()
-    except tk.TclError as exc:
-        pytest.skip(f"no display available: {exc}")
+    # Tcl's library lookup occasionally fails on Windows right after other suites have run in
+    # the same process ("tcl_findLibrary", "usable tk.tcl"); a second attempt succeeds.
+    root = None
+    for _ in range(3):
+        try:
+            root = tk.Tk()
+            break
+        except tk.TclError as exc:
+            error = exc
+    if root is None:
+        pytest.skip(f"no display available: {error}")
     root.withdraw()
     from cryptovault import gui
 
