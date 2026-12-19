@@ -83,8 +83,8 @@ def matrix_html(m: list[list[int]]) -> str:
     )
 
 
-@st.cache_data(show_spinner=False)
 def load_result(name: str) -> dict | None:
+    # Not cached: the file is small, and a cache would keep old numbers after a redeploy.
     path = RESULTS / name
     return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else None
 
