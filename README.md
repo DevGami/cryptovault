@@ -198,9 +198,10 @@ Windows with Python 3.11 and 3.13.
 
 ## Credits
 
-Started as an Information Security lab project by [DevGami](https://github.com/DevGami). This
-version is a rebuild made with Claude, an AI coding assistant. The original code is kept
-unchanged in `legacy/`.
+Started as an Information Security lab project built by [DevGami](https://github.com/DevGami),
+[prashampatel1234](https://github.com/prashampatel1234) and [mjha616](https://github.com/mjha616).
+This version is a rebuild of that work, made by DevGami with Claude, an AI coding assistant. The
+original code is kept unchanged in `legacy/`.
 
 Uses [pyca/cryptography](https://cryptography.io), [zxcvbn](https://github.com/dwolfhub/zxcvbn-python),
 [Streamlit](https://streamlit.io), NumPy, and English letter statistics derived from
