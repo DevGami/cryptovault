@@ -6,6 +6,9 @@ Argon2id, AES-256-GCM in authenticated chunks, and X25519 for sharing with other
 with a command-line tool, a desktop app, and a **Cipher Lab** that breaks the classical ciphers
 the first version of this project relied on.
 
+**Try the Cipher Lab online: [cryptovault-lab.streamlit.app](https://cryptovault-lab.streamlit.app)**
+(the free server may take a minute to wake up).
+
 ![Desktop app](docs/desktop-encrypt.jpg)
 
 ## Why it was rebuilt
@@ -147,7 +150,8 @@ than the original's PBKDF2, but the larger difference is memory: every Argon2id 
 
 ## Run it
 
-Needs Python 3.11 or newer.
+The Cipher Lab runs online at [cryptovault-lab.streamlit.app](https://cryptovault-lab.streamlit.app).
+To run everything locally you need Python 3.11 or newer.
 
 ```bash
 git clone https://github.com/DevGami/cryptovault.git
